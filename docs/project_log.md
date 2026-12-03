@@ -1,4 +1,20 @@
-# 2 Dec 2026
+# 3 Dec 2026 - Phase 1: Validate Mechanical Movements
+
+## Goal (Waiting for printer to get fixed)
+- Learn about the electronics 
+
+Work done:
+- Studied servo and driver electronics and components
+
+Next Step:
+- Further study on PWM, microcontrollers (ESP32), Timers and clock (SDL, SCL), PCA9685
+- Servo Test code and get servo running
+- Servo Caliberation 
+
+
+
+
+# 2 Dec 2026 - Phase 1: Validate Mechanical Movements
 
 
 Work Done: 
@@ -7,7 +23,7 @@ Finished CAD for Custom Servo Horn - F1.1
 Fixing 3D Printer Malfuncting
 Completed design decision log for joint design
 
-Next Step:
+Next Step - WHEN PRINTER IS FIXED:
 - Fix Printer
 - Redesign and print ball socket
 - Print Ball-Rod connector
@@ -19,9 +35,7 @@ Next Step:
 
 
 
-
-
-# 30 Nov 2026
+# 30 Nov 2026 - Phase 1: Validate Mechanical Movements
 
 ## Goal: Adjust CAD to get ready for printing 
 
@@ -31,8 +45,6 @@ Next Step:
 
 
 Work Done:
-
-## Phase 1: Validate Mechanical Movements
 - Measured all dimensions
 - Finalized connection (rod and servo) design
 - Decided to print extended servo horn
