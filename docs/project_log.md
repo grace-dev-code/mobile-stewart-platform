@@ -1,3 +1,24 @@
+# 5 Dec 2026 - Phase 1: Validate Mechanical Movements
+
+## Goal (Waiting for printer to get fixed)
+- Further dive on electronics 
+
+Work Done:
+- Learned about MG90S Servos, it uses a closed loop in its built-in control board 
+- Learned about PWM - for servos to receive signal as a pulse width
+- I2C - serial communication through 2 wires SDA and SCL
+- PCA9685 - Servo Driver, learned about the pins and power supplying
+- ESP32 - Learned about the pins and control categories. 
+-   Power, ADC, DAC, PWM, UART, I2C, SPI, Interrupt, Boot, Touch, and EN pins and buttons. 
+- Power/battery selection
+
+Next Steps:
+- Servo Test 
+- Get IDE environment Going
+- Servo calibration testing
+
+
+
 # 3 Dec 2026 - Phase 1: Validate Mechanical Movements
 
 ## Goal (Waiting for printer to get fixed)
