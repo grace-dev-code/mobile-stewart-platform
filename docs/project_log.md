@@ -1,3 +1,24 @@
+# 6 Dec 2026 - Phase 1: Validate Mechanical Movements
+
+## Goal (Waiting for printer to get fixed)
+- Single Servo testing
+- Set up IDE Environment 
+- Learn PIO Language (C++)
+
+
+Work Done:
+- Finish set up PlatforIO for code within project folder
+
+
+
+Next Step:
+- Single Servo testing
+- Learn C++
+- Servo Calibration testing
+- Calculate servo angle  
+
+
+
 # 5 Dec 2026 - Phase 1: Validate Mechanical Movements
 
 ## Goal (Waiting for printer to get fixed)
