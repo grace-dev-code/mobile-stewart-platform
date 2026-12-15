@@ -1,3 +1,17 @@
+# Update: 10-15 Dec 2026
+
+### Due to 3D printer issues and work specifications, project has been on pause and will be resumed once available printer has been allocated. At the mean while, servo testing has been on halt due to the lack of power source supply. Thus, the project will be on pause until these technical and material issues are resolved.
+
+Next Step: 
+- Learn C++ 
+- Learn Matlab through Onramp course 
+
+
+
+
+
+
+
 # 6 Dec 2026 - Phase 1: Validate Mechanical Movements
 
 ## Goal (Waiting for printer to get fixed)
